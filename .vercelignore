@@ -1,0 +1,6 @@
+.env*
+.vercel-cli/
+docs/
+tests/
+supabase/
+README.md
