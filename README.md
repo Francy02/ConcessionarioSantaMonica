@@ -16,6 +16,11 @@
   <a href="#per-chi-sviluppa">Sviluppo</a>
 </p>
 
+<p align="center">
+  <a href="https://dsc.gg/chillinroom"><img src="https://img.shields.io/badge/Discord-Chillin%27%20Room-5865F2" alt="Discord: Chillin' Room"></a>
+  <a href="https://ko-fi.com/francy02"><img src="https://img.shields.io/badge/Sostienimi%20su%20Ko--fi-72a4f2" alt="Sostienimi su Ko-fi"></a>
+</p>
+
 **Concessionario è il gestionale di un concessionario di auto per il server di gioco di
 ruolo Santa Monica RP.** Il personale timbra i turni e registra le vendite; chi dirige vede
 cassa, margini e orari più affollati. Tutti gli importi sono valuta del gioco.
@@ -134,6 +139,12 @@ node tests/browser.mjs
 
 Il test browser richiede il server locale sulla porta 5173 e Chromium Playwright installato (`npx playwright install chromium`); si può specificare un browser locale tramite `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`. I test database eseguono lo schema in PostgreSQL temporaneo tramite PGlite, simulando il contesto di identità Supabase. L'integrazione OAuth reale va verificata dopo il collegamento agli account.
 </details>
+
+## Comunità e sostegno
+
+- **[Chillin' Room](https://dsc.gg/chillinroom)** è il mio server Discord: passa a salutare.
+- Il gestionale è gratis. Se ti piace, puoi [sostenermi su Ko-fi](https://ko-fi.com/francy02): non sblocca niente, ma
+  aiuta.
 
 ## Note legali
 
